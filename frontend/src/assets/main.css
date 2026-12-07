@@ -1,0 +1,303 @@
+:root {
+  --aqua-50: #ecfeff;
+  --aqua-100: #cffafe;
+  --aqua-200: #a5f3fc;
+  --aqua-300: #67e8f9;
+  --aqua-500: #06b6d4;
+  --aqua-600: #0891b2;
+  --aqua-700: #0e7490;
+  --aqua-800: #155e75;
+  --aqua-900: #164e63;
+
+  --bg-page: #f0fdfa;
+  --bg-card: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --border-aqua: #99f6e4;
+  --danger-bg: #fef2f2;
+  --danger-border: #fca5a5;
+  --danger-text: #991b1b;
+  --success-bg: #ecfdf5;
+  --success-border: #6ee7b7;
+  --success-text: #065f46;
+  --shadow-sm: 0 4px 14px rgba(8, 145, 178, 0.08);
+  --shadow-md: 0 10px 25px rgba(14, 116, 144, 0.12);
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  background: linear-gradient(180deg, var(--aqua-50) 0%, var(--bg-page) 100%);
+  color: var(--text-main);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* Barra de navegación */
+nav,
+.navbar {
+  background: linear-gradient(90deg, var(--aqua-800) 0%, var(--aqua-600) 50%, var(--aqua-500) 100%);
+  color: #ffffff;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+nav a,
+.navbar a {
+  color: #ecfeff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.45rem 0.8rem;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover,
+.navbar a:hover,
+nav a.router-link-active,
+.navbar a.router-link-active {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+}
+
+/* Contenedor principal */
+main,
+.page-section {
+  max-width: 1050px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  color: var(--aqua-900);
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+.page-header h2 {
+  margin-bottom: 0;
+}
+
+h3 {
+  color: var(--aqua-800);
+  font-size: 1.15rem;
+  margin-bottom: 0.35rem;
+}
+
+/* Tarjetas */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--aqua-200);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.auth-card,
+.form-card {
+  max-width: 480px;
+  margin: 2rem auto;
+  box-shadow: var(--shadow-md);
+}
+
+.detalle-card {
+  max-width: 620px;
+  margin-top: 1.25rem;
+}
+
+/* Formularios */
+.form-group {
+  margin-bottom: 1.1rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: var(--aqua-900);
+  margin-bottom: 0.4rem;
+  font-size: 0.92rem;
+}
+
+.form-group input[type='text'],
+.form-group input[type='password'],
+.form-group input[type='email'],
+.form-group textarea {
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 1.5px solid var(--aqua-200);
+  border-radius: 8px;
+  font-size: 0.96rem;
+  color: var(--text-main);
+  background-color: #f8ffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--aqua-500);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.2);
+}
+
+.form-group input[type='file'] {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1.5px dashed var(--aqua-500);
+  border-radius: 8px;
+  background-color: var(--aqua-50);
+  color: var(--aqua-900);
+  font-size: 0.9rem;
+}
+
+/* Botones y enlaces de acción */
+button,
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  background: linear-gradient(135deg, var(--aqua-600) 0%, var(--aqua-500) 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1.15rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover:not(:disabled),
+.btn-primary:hover {
+  filter: brightness(1.05);
+  box-shadow: 0 6px 16px rgba(8, 145, 178, 0.25);
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.btn-danger {
+  background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
+}
+
+button.btn-danger:hover:not(:disabled) {
+  box-shadow: 0 6px 16px rgba(220, 38, 38, 0.25);
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+/* Cuadrícula de contactos */
+.contactos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.contacto-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.9rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.contacto-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--aqua-500);
+  box-shadow: var(--shadow-md);
+}
+
+.contacto-info p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  margin-top: 0.25rem;
+}
+
+/* Avatares */
+.avatar {
+  width: 68px;
+  height: 68px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--aqua-300);
+  background-color: var(--aqua-100);
+}
+
+.avatar-lg {
+  width: 112px;
+  height: 112px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--aqua-500);
+  background-color: var(--aqua-100);
+  margin-bottom: 0.75rem;
+}
+
+/* Alertas y textos auxiliares */
+.alert {
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  border: 1px solid transparent;
+}
+
+.alert-success {
+  background-color: var(--success-bg);
+  border-color: var(--success-border);
+  color: var(--success-text);
+}
+
+.alert-error {
+  background-color: var(--danger-bg);
+  border-color: var(--danger-border);
+  color: var(--danger-text);
+}
+
+.helper-link {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.helper-link a {
+  color: var(--aqua-700);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.helper-link a:hover {
+  text-decoration: underline;
+}
