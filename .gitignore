@@ -1,0 +1,9 @@
+# Dependencias y build del frontend
+frontend/node_modules/
+frontend/dist/
+
+# Archivos de entorno o sistema
+.DS_Store
+Thumbs.db
+*.log
+.env
