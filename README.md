@@ -21,8 +21,8 @@ Proyecto Full Stack: aplicación web para gestionar contactos personales con aut
 
 | Servicio | URL |
 |----------|-----|
-| Frontend (GitHub Pages) |  |
-| Backend (API) |  |
+| Frontend (GitHub Pages) | https://gomezsanchezpaolakasumy-star.github.io/agenda-contactos-fullstack/ |
+| Backend (API) | https://agenda-api.kr0nn0snexus.com/api |
 | Repositorio | https://github.com/gomezsanchezpaolakasumy-star/agenda-contactos-fullstack/ |
 
 ---
