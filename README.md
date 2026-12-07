@@ -11,7 +11,7 @@ Proyecto Full Stack: aplicación web para gestionar contactos personales con aut
 
 | Integrante | Rol | Responsabilidades | GitHub |
 |------------|-----|-------------------|--------|
-| _Nombre completo_ | _Backend / Frontend / DB / Despliegue_ | _Descripción breve_ | [@usuario](https://github.com/usuario) |
+| Rosales Gonzalez Chrsitian Eduardo | _Backend / Frontend / DB / Despliegue | https://github.com/Kr0nn0sDevs |
 | _Nombre completo_ | _Rol_ | _Descripción breve_ | [@usuario](https://github.com/usuario) |
 | _Nombre completo_ | _Rol_ | _Descripción breve_ | [@usuario](https://github.com/usuario) |
 
@@ -21,9 +21,9 @@ Proyecto Full Stack: aplicación web para gestionar contactos personales con aut
 
 | Servicio | URL |
 |----------|-----|
-| Frontend (GitHub Pages) | `https://<usuario>.github.io/<repositorio>/` |
-| Backend (API) | `https://<tu-backend>.alwaysdata.net/api` |
-| Repositorio | `https://github.com/<usuario>/<repositorio>` |
+| Frontend (GitHub Pages) |  |
+| Backend (API) |  |
+| Repositorio | https://github.com/gomezsanchezpaolakasumy-star/agenda-contactos-fullstack/ |
 
 ---
 
