@@ -25,7 +25,17 @@ async function request(endpoint, { method = 'GET', body = null, isFormData = fal
   }
 
   const response = await fetch(`${baseUrl}${endpoint}`, options)
-  const data = await response.json()
+  const rawText = await response.text()
+
+  let data
+  try {
+    data = rawText ? JSON.parse(rawText) : {}
+  } catch (_) {
+    data = {
+      success: false,
+      message: `Respuesta inválida del servidor (HTTP ${response.status}).`
+    }
+  }
 
   if (response.status === 401) {
     authStore.clearSession()
