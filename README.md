@@ -11,9 +11,9 @@ Proyecto Full Stack: aplicación web para gestionar contactos personales con aut
 
 | Integrante | Rol | Responsabilidades | GitHub |
 |------------|-----|-------------------|--------|
-| Rosales Gonzalez Chrsitian Eduardo | _Backend / Frontend / DB / Despliegue | https://github.com/Kr0nn0sDevs |
-| _Nombre completo_ | _Rol_ | _Descripción breve_ | [@usuario](https://github.com/usuario) |
-| _Nombre completo_ | _Rol_ | _Descripción breve_ | [@usuario](https://github.com/usuario) |
+| Rosales Gonzalez Chrsitian Eduardo |
+| Gomez Sanchez Paola Kasumy | 
+| Hernandez Aguilar Brandon Emilio | 
 
 ---
 
